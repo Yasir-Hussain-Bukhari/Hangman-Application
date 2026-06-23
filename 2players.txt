@@ -1,0 +1,81 @@
+new york
+london
+paris
+tokyo
+sydney
+los angeles
+rome
+dubai
+singapore
+barcelona
+berlin
+istanbul
+bangkok
+amsterdam
+hong kong
+moscow
+venice
+prague
+chicago
+san francisco
+rio de janeiro
+cape town
+beijing
+madrid
+vienna
+florence
+seoul
+toronto
+mexico city
+shanghai
+buenos aires
+lisbon
+kuala lumpur
+mumbai
+athens
+cairo
+dublin
+edinburgh
+melbourne
+stockholm
+jakarta
+havana
+oslo
+vancouver
+munich
+warsaw
+brussels
+kyoto
+copenhagen
+bangalore
+manila
+bogota
+santiago
+delhi
+lima
+montreal
+jerusalem
+zürich
+helsinki
+reykjavik
+san diego
+seattle
+nairobi
+ho chi minh city
+casablanca
+doha
+quebec city
+johannesburg
+marrakech
+krakow
+brisbane
+tbilisi
+perth
+tallinn
+valencia
+naples
+marseille
+porto
+abu dhabi
+salzburg
+gothenburg

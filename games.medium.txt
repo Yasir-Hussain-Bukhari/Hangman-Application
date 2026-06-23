@@ -1,0 +1,250 @@
+monopoly  
+scrabble  
+clue  
+risk  
+jenga  
+settlers of catan  
+dungeons and dragons  
+overwatch  
+valorant  
+portal  
+the sims  
+simcity  
+age of empires  
+stardew valley  
+plants vs zombies: garden warfare  
+team fortress 2  
+left 4 dead  
+counter-strike  
+half-life  
+call of duty  
+battlefield  
+warcraft iii  
+starcraft  
+command and conquer  
+league of legends  
+world of warcraft  
+apex legends  
+pubg  
+diablo iii  
+hearthstone  
+spore  
+rollercoaster tycoon  
+zoo tycoon  
+civilization v  
+civilization vi  
+cities: skylines  
+crusader kings iii  
+europa universalis iv  
+banished  
+frostpunk  
+papers, please  
+the witness  
+return of the obra dinn  
+baba is you  
+inside  
+limbo  
+celeste  
+hollow knight  
+ori and the blind forest  
+ori and the will of the wisps  
+cuphead  
+shovel knight  
+hyper light drifter  
+undertale  
+deltarune  
+dead cells  
+enter the gungeon  
+risk of rain  
+risk of rain 2  
+slay the spire  
+hades  
+binding of isaac  
+don't starve  
+don't starve together  
+factorio  
+terraria  
+minecraft dungeons  
+subnautica  
+no man's sky  
+starbound  
+kerbal space program  
+astroneer  
+journey  
+gris  
+firewatch  
+what remains of edith finch  
+the stanley parable  
+gone home  
+outer wilds  
+disco elysium  
+divinity: original sin 2  
+baldur's gate 3  
+pillars of eternity  
+wasteland 3  
+dragon age: origins  
+dragon age: inquisition  
+the elder scrolls v: skyrim  
+the elder scrolls iv: oblivion  
+fallout 3  
+fallout: new vegas  
+fallout 4  
+mass effect  
+mass effect 2  
+mass effect 3  
+mass effect: andromeda  
+cyberpunk 2077  
+the witcher  
+the witcher 2  
+the witcher 3: wild hunt  
+shadowrun returns  
+shadowrun: dragonfall  
+shadowrun: hong kong  
+xcom: enemy unknown  
+xcom 2  
+phoenix point  
+stellaris  
+hearts of iron iv  
+total war: three kingdoms  
+total war: warhammer ii  
+total war: rome ii  
+mount & blade: warband  
+mount & blade ii: bannerlord  
+for honor  
+dark souls  
+dark souls ii  
+dark souls iii  
+bloodborne  
+sekiro: shadows die twice  
+elden ring  
+demon's souls  
+horizon zero dawn  
+horizon forbidden west  
+death stranding  
+ghost of tsushima  
+red dead redemption  
+red dead redemption 2  
+grand theft auto v  
+grand theft auto iv  
+grand theft auto: san andreas  
+grand theft auto iii  
+grand theft auto: vice city  
+max payne  
+max payne 2  
+max payne 3  
+l.a. noire  
+the last of us  
+the last of us part ii  
+uncharted  
+uncharted 2  
+uncharted 3  
+uncharted 4  
+ratchet & clank  
+ratchet & clank: rift apart  
+sly cooper  
+jak and daxter  
+crash bandicoot  
+crash bandicoot 2  
+spyro the dragon  
+spyro 2  
+spyro 3  
+medievil  
+a hat in time  
+yooka-laylee  
+banjo-kazooie  
+banjo-tooie  
+conker's bad fur day  
+super mario 64  
+super mario sunshine  
+super mario galaxy  
+super mario galaxy 2  
+super mario odyssey  
+luigi's mansion  
+luigi's mansion 3  
+yoshi's woolly world  
+yoshi's crafted world  
+donkey kong country  
+donkey kong country 2  
+donkey kong country 3  
+donkey kong country returns  
+donkey kong country: tropical freeze  
+kirby star allies  
+kirby and the forgotten land  
+kirby's epic yarn  
+metroid prime  
+metroid prime 2  
+metroid prime 3  
+metroid prime remastered  
+metroid: dread  
+legend of zelda: ocarina of time  
+legend of zelda: majora's mask  
+legend of zelda: the wind waker  
+legend of zelda: twilight princess  
+legend of zelda: skyward sword  
+legend of zelda: breath of the wild  
+legend of zelda: tears of the kingdom  
+fire emblem: three houses  
+fire emblem: engage  
+advance wars  
+advance wars 2  
+advance wars: re-boot camp  
+pokemon red  
+pokemon blue  
+pokemon yellow  
+pokemon gold  
+pokemon silver  
+pokemon crystal  
+pokemon ruby  
+pokemon sapphire  
+pokemon emerald  
+pokemon diamond  
+pokemon pearl  
+pokemon platinum  
+pokemon black  
+pokemon white  
+pokemon x  
+pokemon y  
+pokemon sword  
+pokemon shield  
+pokemon scarlet  
+pokemon violet  
+monster hunter world  
+monster hunter rise  
+monster hunter stories  
+dragon quest xi  
+dragon quest builders  
+persona 5  
+persona 4  
+persona 3  
+shin megami tensei v  
+yakuza 0  
+yakuza: like a dragon  
+nier automata  
+nier replicant  
+bayonetta  
+bayonetta 2  
+bayonetta 3  
+devil may cry  
+devil may cry 2  
+devil may cry 3  
+devil may cry 4  
+devil may cry 5  
+street fighter ii  
+street fighter iii  
+street fighter iv  
+street fighter v  
+mortal kombat  
+mortal kombat ii  
+mortal kombat 11  
+tekken  
+tekken 2  
+tekken 3  
+tekken 7  
+soulcalibur  
+soulcalibur ii  
+soulcalibur iii  
+soulcalibur vi  
+smash bros  
+smash bros melee  
+smash bros brawl  
+smash bros ultimate  
